@@ -3,6 +3,11 @@
   <img src="./sheep.svg" alt="git-baack" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./sheep-grass-dark.svg">
+  <img src="./sheep-grass.svg" alt="git-baack 잔디밭" width="100%">
+</picture>
+
 <h3 align="center">Backend</h3>
 
 <p align="center">
