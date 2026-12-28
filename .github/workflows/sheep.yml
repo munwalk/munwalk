@@ -15,5 +15,4 @@ jobs:
         with:
           timezone: Asia/Seoul
           style: pixel
-          favorite: random
           picture: both
