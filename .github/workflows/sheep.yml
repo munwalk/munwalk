@@ -14,3 +14,5 @@ jobs:
       - uses: munwalk/git-baack@v1
         with:
           timezone: Asia/Seoul
+          style: pixel
+          picture: both
